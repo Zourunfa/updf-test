@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'Noto Sans SC';
+  src: url(../fonts/NotoSansSC-Medium.otf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'Noto Sans SC';
+  src: url(../fonts/NotoSansSC-Regular.otf);
+}
+@font-face {
+  font-family: 'Noto Sans JP';
+  src: url(../fonts/NotoSansJP-Bold.ttf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'Noto Sans JP';
+  src: url(../fonts/NotoSansJP-SemiBold.ttf);
+}
+@font-face {
+  font-family: 'GoogleSans';
+  src: url(../fonts/GoogleSans-Bold-v1.woff2);
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'GoogleSans';
+  src: url(../fonts/GoogleSans-Regular-v1.woff2);
+}
+
+body {
+  font-size: 16px;
+  overflow-x: hidden;
+  font-family: 'GoogleSans', 'Noto Sans SC', 'Microsoft Yahei';
+}
+html {
+  &.ja-JP {
+    body {
+      font-family: 'GoogleSans', 'Microsoft Yahei';
+    }
+  }
+  &.safari {
+    body {
+      font-family: 'PingFang SC', 'Noto Sans SC';
+    }
+    &.ja-JP {
+      body {
+        font-family: 'PingFang SC';
+      }
+    }
+  }
+}

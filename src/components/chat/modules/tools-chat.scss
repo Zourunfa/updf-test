@@ -1,0 +1,107 @@
+.tools-prompt {
+  width: 100%;
+  max-width: 4.6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  z-index: 1;
+  padding: .12rem;
+  &.step1 {
+    ul {
+      li {
+        transition: all .5s;
+        border-radius: inherit;
+        cursor: pointer;
+        font-size: .14rem;
+        &:hover {
+          background: var(--color-li-hover-bg);
+        }
+      }
+    }
+  }
+  &.step2 {
+    max-width: 3.9rem;
+    ul {
+      background: none;
+      .select-page {
+        display: flex;
+        justify-content: space-between;
+        color: var(--color-black-dark);
+      }
+      .page-number {
+        width: 25%;
+      }
+      .send-btn {
+        width: 37%;
+      }
+      li {
+        font-size: .14rem;
+        .el-select {
+          min-height: 0.4rem;
+        }
+      }
+    }
+  }
+  .title {
+    font-size: .16rem;
+    font-weight: bold;
+    margin: 0.04rem 0.08rem 0.04rem 0.04rem;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    color: var(--color-black-dark);
+    .tip {
+      width: 100%;
+      margin-top: .04rem;
+    }
+    .back {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+  }
+  .tip {
+    font-size: .14rem;
+    color: var(--color-grey-tip);
+    font-weight: normal;
+    &.tip02 {
+      margin-top: .16rem;
+      padding-left: .08rem;
+    }
+  }
+  ul {
+    width: 100%;
+    box-sizing: border-box;
+    background: var(--color-white);
+    border-radius: .08rem;
+    margin-top: .08rem;
+    li {
+      text-align: left;
+      display: flex;
+      align-items: center;
+      height: .48rem;
+      padding: .08rem;
+      box-sizing: border-box;
+      >svg {
+        margin-right: .04rem;
+      }
+      .current-page, .language-flag {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 0.08rem;
+        height: .2rem;
+        margin-left: .16rem;
+        border-radius: 0.04rem;
+        font-size: .12rem;
+        color: var(--color-grey);
+        background: var(--color-prompt-border);
+      }
+      .language-flag {
+        margin-left: .16rem;
+      }
+    }
+  }
+}

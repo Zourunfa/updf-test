@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, viewport-fit=cover">
+    <title>UPDF AI</title>
+    <script src="https://accounts.updf.cn/accountSdk/index.js?v=1.0.7&version=1.0.66"></script>
+    <link rel="stylesheet" href="https://accounts.updf.com/accountSdk/index.css?v=1.0.7&version=1.0.66">
+    <script>
+      var isCom = location.host.indexOf('updf.ai') >= 0
+    </script>
+ 
+    <script>
+   
+   var longestPalindrome = function(str) {
+
+function judgeStr(str){
+   
+   return  str.split('').reverse().join('').toString() === str
+ }
+let maxLen = 0
+  
+   for(let i=0;i<=str.length;i++){
+     for(let j=str.length;j>=i;j--){
+       let midStr = str.slice(i,j)
+       if(midStr.length <maxLen){
+         continue
+       }
+       if(judgeStr(midStr)){
+         maxLen = Math.max(maxLen,midStr.length)
+       }
+     }
+   }
+   return maxLen
+};
+  
+      console.log(longestPalindrome("cbbd"))
+      
+    </script>
+  </head>
+  <body>
+  
+  </body>
+</html>

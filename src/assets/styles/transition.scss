@@ -1,0 +1,58 @@
+/* 默认从下到上淡入淡出 */
+.v-enter-active,
+.v-leave-active,
+.fade-top-enter-active,
+.fade-top-leave-active {
+  transition: all 0.3s ease;
+}
+.v-enter-from,
+.v-leave-to,
+.fade-top-enter-from,
+.fade-top-leave-to {
+  opacity: 0;
+  transform: translateY(-50px);
+}
+
+/* 从下到上淡入淡出 */
+.fade-bottom-enter-active,
+.fade-bottom-leave-active {
+  transition: all 0.3s ease;
+}
+.fade-bottom-enter-from,
+.fade-bottom-leave-to {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+/* 从右到左淡入淡出 */
+.fade-right-enter-active,
+.fade-right-leave-active {
+  transition: all 0.3s ease;
+}
+.fade-right-enter-from,
+.fade-right-leave-to {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+/* 从左到右淡入淡出 */
+.fade-left-enter-active,
+.fade-left-leave-active {
+  transition: all 0.3s ease;
+}
+.fade-left-enter-from,
+.fade-left-leave-to {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+/* 淡入淡出 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: all 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}

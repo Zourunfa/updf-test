@@ -1,0 +1,97 @@
+@import 'font.scss';
+@import 'transition.scss';
+/* semantic color variables for this project */
+:root {
+  --color-grey: #8A8A8A; // 灰色
+  --color-grey-tip: #B8B8B8; // 灰色提示
+  --color-grey-light: #353535; // 亮灰色
+  --color-black: #000; // 黑色
+  --color-black-dark: #242424; // 暗黑色
+  --color-white: #fff; // 白色
+  --color-purple: #A07EFF; // 紫色
+  --color-blue: #6461FF; // 蓝色
+  --color-body-bg: #F0F0F0;
+  --color-section-bg: rgba(247, 247, 247, 0.90);
+  --color-section-header-bg: rgba(247, 247, 247, 0.90);
+  --font-size-html: 100px;
+  --color-li-hover-bg: #EAEAEA; // 列表鼠标经过背景色
+
+  // 提示弹窗颜色
+  --color-prompt-bg: #F7F7F7;
+  --color-prompt-border: rgba(0, 0, 0, 0.08);
+  --color-prompt-boxshadow: 0px 4px 24px 0px #0000001A;
+
+  // 表格边框
+  --color-table-border: #efefef;  
+  --color-table-th-bg: #F7F7F7;  
+
+  // 修改elment-plus 默认颜色
+  --el-color-primary: #C08FFF!important;
+  --el-color-primary-light-3: #d3b1ff!important;
+  --el-color-primary-light-5: #e0c7ff!important;
+  --el-color-primary-light-7: #ecddff!important;
+  --el-color-primary-light-8: #f2e9ff!important;
+  --el-color-primary-light-9: #f9f4ff!important;
+  --el-color-primary-dark-2: #9a72cc!important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-body-bg: #F0F0F0;
+    --color-section-bg: rgba(247, 247, 247, 0.90);
+  }
+}
+
+// @media screen and (max-width: 400px) {
+//   :root {
+//     --font-size-html: 90px;
+//   }
+// }
+
+html {
+  font-size: var(--font-size-html);
+  background-color: var(--color-body-bg);
+  &.disabled-select { // 禁止选择文字
+    * {
+      -webkit-user-select: none; /* Safari */
+      -moz-user-select: none;    /* Firefox */
+      -ms-user-select: none;     /* IE/Edge */
+      user-select: none;         /* 标准语法 */
+    }
+  }
+}
+* {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+button, svg {
+  border: none;
+  &:hover, &:focus-visible, &:focus {
+    outline: none;
+  }
+}
+section {
+  background-color: var(--color-section-bg);
+  border-radius: .12rem;
+  box-shadow: 0px 0px 24px 0px rgba(0, 0, 0, 0.10);
+  backdrop-filter: blur(10px);
+}
+.custom-scroll {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+// 鼠标经过时给一点位移效果
+.hover-translate {
+  transition: all .5s;
+  transition-duration: .3s!important;
+  cursor: pointer;
+  &:hover {
+    opacity: .9;
+    transform: translate(-1px, -1px);
+  }
+}
+:focus-visible {
+  outline: none;
+}

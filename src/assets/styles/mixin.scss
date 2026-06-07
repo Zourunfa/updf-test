@@ -1,0 +1,51 @@
+// 单行或多行文本超出用省略号代替
+@mixin textOverflow($line: 1) {
+  @if $line == 1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  } @else {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: $line;
+    -webkit-box-orient: vertical;
+  }
+}
+
+/**
+* 文字渐变
+* @gradientColor 包括渐变角度和百分比的渐变值：比如：91deg,#433dff 49.11%,#b04bff 102.26%
+* $defaultColor 不支持渐变时的颜色
+**/
+@mixin textColorGradient($gradientColor, $defaultColor) {
+  background: linear-gradient(#{$gradientColor});
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #{$defaultColor};
+  --default-color: #{$defaultColor};
+}
+
+/**
+* 背景渐变
+* @gradientColor 包括渐变角度和百分比的渐变值：比如：91deg,#433dff 49.11%,#b04bff 102.26%
+* $defaultColor 不支持渐变时的颜色
+**/
+@mixin backgroundGradient($gradientColor, $defaultColor) {
+  background: linear-gradient(#{$gradientColor});
+  --default-color: #{$defaultColor};
+}
+
+/**
+* 边框渐变
+* $bgGradientColor 背景色
+* @borderGradientColor 包括渐变角度和百分比的渐变值：比如：91deg,#433dff 49.11%,#b04bff 102.26%
+* $borderWidth 边框宽度
+**/
+@mixin borderGradient($bgGradientColor, $borderGradientColor, $borderWidth: 1) {
+  border: #{$borderWidth} solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+  background-image: linear-gradient(#{$bgGradientColor}), linear-gradient(#{$borderGradientColor});
+}
